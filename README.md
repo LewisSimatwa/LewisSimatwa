@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @LewisSimatwa
+- 👋 Hi, I’m Lewis Simatwa
 - 👀 I’m interested in ... Cloud infrastructure, Cloud security, RPA(Robotic process Automation), Data analysis and ERP systems
 - 🌱 I’m currently learning ... Cloud Infrastucture
 - 💞️ I’m looking to collaborate on ... All projects.
